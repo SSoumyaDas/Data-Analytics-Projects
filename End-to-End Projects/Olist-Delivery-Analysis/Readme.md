@@ -2,6 +2,7 @@
 
 An end-to-end analysis of the Olist Brazilian e-commerce dataset (2016–2018) using PostgreSQL and Power BI.
 
+![Dashboard](dashboard.png)
 
 ## 1. Business requirement
 *A self-defined brief for this portfolio project.*
