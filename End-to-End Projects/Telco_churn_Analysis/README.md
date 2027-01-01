@@ -2,7 +2,7 @@
 
 An end-to-end churn analysis of 7,043 telecom customers using PostgreSQL, Python and Power BI.
 
-![Dashboard](dashboard.png)
+![Dashboard](Dashboard.png)
 
 ## 1. Business requirement
 *A self-defined brief for this portfolio project.*
@@ -34,7 +34,7 @@ All queries are in [telco_churn_analysis.sql](telco_churn_analysis.sql).
 - Compared churn by contract, tenure group, internet service and their combinations.
 
 ## 5. Python
-Notebook: [telco_churn.ipynb](telco_churn.ipynb) (pandas, matplotlib).
+Notebook: [telco_churn_analysis.ipynb](telco_churn_analysis.ipynb) (pandas, matplotlib).
 
 - Loaded the clean data and checked for missing values.
 - Compared monthly charges of leavers and stayers with a box plot.
